@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Atiya Cook</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="bandeau">
+        Bienvenue dans notre univers gourmand ♡
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+
+            <div class="navbar-header">
+
+                <button class="navbar-toggle" type="button"
+                    data-toggle="collapse" data-target="#menu"
+                    aria-label="Ouvrir le menu">
+                    ☰
+                </button>
+
+                <a class="logo" href="index.html">Atiya Cook</a>
+
+            </div>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="recettes.html">Recettes</a></li>
+                    <li><a class="lien-contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Présentation -->
+
+    <section class="presentation">
+        <p class="sous-titre">RESTONS EN CONTACT</p>
+        <h2>Et si on échangeait ?</h2>
+        <p>Une question, une suggestion ou une recette à partager ?</p>
+    </section>
+
+    <section class="container espace-contact">
+
+        <!-- Partie gauche -->
+
+        <article class="contact-visuel">
+
+            <img src="assets/images/contact.jpg"
+                alt="Ingrédients et ustensiles de cuisine">
+
+            <div class="texte-contact">
+                <p class="sous-titre">PARTAGEONS NOS SAVEURS</p>
+
+                <h2>La cuisine, une passion à partager.</h2>
+
+                <p>
+                    Vos idées, vos recettes et vos suggestions
+                    sont toujours les bienvenues.
+                </p>
+
+                <p class="signature">Avec passion, Atiya Cook ♡</p>
+            </div>
+
+        </article>
+
+        <!-- Partie droite : formulaire -->
+
+        <div class="contact">
+
+            <h2>Écrivez-nous</h2>
+
+            <form id="form-contact">
+
+                <div class="ligne-contact">
+
+                    <div>
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom"
+                            placeholder="Votre nom" required>
+                    </div>
+
+                    <div>
+                        <label for="prenom">Prénom</label>
+                        <input type="text" id="prenom"
+                            placeholder="Votre prénom" required>
+                    </div>
+
+                </div>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email"
+                    placeholder="Votre adresse e-mail" required>
+
+                <label for="sujet">Sujet</label>
+                <input type="text" id="sujet"
+                    placeholder="Sujet de votre message" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5"
+                    placeholder="Écrivez votre message ici..." required></textarea>
+
+                <button type="submit" class="bouton">
+                    Envoyer mon message →
+                </button>
+
+            </form>
+
+            <p id="confirmation" role="status"></p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Pied de page -->
+
+<footer>
+
+    <div class="container pied-page">
+
+        <div>
+            <h2>Atiya Cook</h2>
+            <p>Des saveurs d'ici et d'ailleurs,<br>
+                à découvrir et à partager.</p>
+        </div>
+
+        <div>
+            <h3>Navigation</h3>
+            <a href="index.html">Accueil</a>
+            <a href="recettes.html">Nos recettes</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h3>À découvrir</h3>
+            <a href="recettes.html">Entrées</a>
+            <a href="recettes.html">Plats principaux</a>
+            <a href="recettes.html">Desserts</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Atiya Cook — Fait avec passion ♡
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="assets/js/menu.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

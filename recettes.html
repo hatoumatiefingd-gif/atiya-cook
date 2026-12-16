@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atiya Cook - Recettes</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="bandeau">
+        Bienvenue dans notre univers gourmand ♡
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+
+            <div class="navbar-header">
+                <button class="navbar-toggle"
+                    type="button"
+                    data-toggle="collapse"
+                    data-target="#menu"
+                    aria-label="Ouvrir le menu">
+                    ☰
+                </button>
+
+                <a class="logo" href="index.html">Atiya Cook</a>
+            </div>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="recettes.html">Recettes</a></li>
+                    <li><a class="lien-contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Présentation -->
+
+    <section class="presentation">
+        <p class="sous-titre">À TABLE !</p>
+        <h2>Découvrez nos recettes</h2>
+        <p>Des idées gourmandes pour toutes vos envies.</p>
+    </section>
+
+    <section class="container liste-recettes">
+
+        <!-- Recherche et filtre -->
+
+        <div class="filtres">
+
+            <input type="search" id="recherche"
+                placeholder="Rechercher une recette..."
+                aria-label="Rechercher une recette">
+
+            <select id="categorie" aria-label="Catégorie">
+                <option value="toutes">Toutes les catégories</option>
+                <option value="entree">Entrées</option>
+                <option value="plat">Plats principaux</option>
+                <option value="dessert">Desserts</option>
+            </select>
+
+        </div>
+
+        <!-- Liste des recettes -->
+
+        <div class="grille-recettes">
+
+            <article data-categorie="entree">
+                <a href="recette.html?id=nems">
+                    <img src="assets/images/nems.jpg" alt="Nems">
+                    <p class="categorie">ENTRÉE</p>
+                    <h3>Nems</h3>
+                </a>
+            </article>
+
+            <article data-categorie="plat">
+                <a href="recette.html?id=attieke">
+                    <img src="assets/images/attieke.jpg" alt="Attiéké poisson">
+                    <p class="categorie">PLAT PRINCIPAL</p>
+                    <h3>Attiéké poisson</h3>
+                </a>
+            </article>
+
+            <article data-categorie="plat">
+                <a href="recette.html?id=thieboudiene">
+                    <img src="assets/images/thieboudiene.jpg" alt="Thiéboudiène">
+                    <p class="categorie">PLAT PRINCIPAL</p>
+                    <h3>Thiéboudiène</h3>
+                </a>
+            </article>
+
+            <article data-categorie="dessert">
+                <a href="recette.html?id=degue">
+                    <img src="assets/images/degue.jpg" alt="Dèguè">
+                    <p class="categorie">DESSERT</p>
+                    <h3>Dèguè</h3>
+                </a>
+            </article>
+
+            <article data-categorie="plat">
+                <a href="recette.html?id=yassa">
+                    <img src="assets/images/yassa.jpg" alt="Poulet yassa">
+                    <p class="categorie">PLAT PRINCIPAL</p>
+                    <h3>Poulet yassa</h3>
+                </a>
+            </article>
+
+            <article data-categorie="plat">
+                <a href="recette.html?id=chawarma">
+                    <img src="assets/images/chawarma.jpg" alt="Chawarma au poulet">
+                    <p class="categorie">PLAT PRINCIPAL</p>
+                    <h3>Chawarma au poulet</h3>
+                </a>
+            </article>
+
+        </div>
+
+        <p id="aucun-resultat" hidden>
+            Aucune recette trouvée.
+        </p>
+
+    </section>
+
+</main>
+
+<!-- Pied de page -->
+
+<footer>
+
+    <div class="container pied-page">
+
+        <div>
+            <h2>Atiya Cook</h2>
+            <p>Des saveurs d'ici et d'ailleurs,<br>
+                à découvrir et à partager.</p>
+        </div>
+
+        <div>
+            <h3>Navigation</h3>
+            <a href="index.html">Accueil</a>
+            <a href="recettes.html">Nos recettes</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h3>À découvrir</h3>
+            <a href="recettes.html">Entrées</a>
+            <a href="recettes.html">Plats principaux</a>
+            <a href="recettes.html">Desserts</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Atiya Cook — Fait avec passion ♡
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="assets/js/menu.js"></script>
+<script src="assets/js/search.js"></script>
+
+</body>
+</html>

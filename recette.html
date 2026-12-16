@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atiya Cook - Détail recette</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="bandeau">
+        Bienvenue dans notre univers gourmand ♡
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+
+            <div class="navbar-header">
+                <button class="navbar-toggle"
+                    type="button"
+                    data-toggle="collapse"
+                    data-target="#menu"
+                    aria-label="Ouvrir le menu">
+                    ☰
+                </button>
+
+                <a class="logo" href="index.html">Atiya Cook</a>
+            </div>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a class="actif" href="recettes.html">Recettes</a></li>
+                    <li><a class="lien-contact" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Présentation de la recette -->
+
+    <section class="presentation">
+        <p class="sous-titre">À VOS FOURNEAUX !</p>
+        <h2 id="nom"></h2>
+    </section>
+
+    <!-- Détail de la recette -->
+
+    <section class="container detail-recette" id="detail">
+
+        <div class="fiche-recette">
+
+            <img id="photo" alt="">
+
+            <div class="informations">
+
+                <h2>Informations</h2>
+
+                <p><strong>Temps :</strong> <span id="temps"></span></p>
+
+                <p><strong>Difficulté :</strong> <span id="difficulte"></span></p>
+
+                <h2>Ingrédients</h2>
+
+                <ul id="ingredients"></ul>
+
+            </div>
+
+        </div>
+
+        <!-- Étapes de préparation -->
+
+        <div class="preparation">
+            <h2>Étapes de préparation</h2>
+            <ol id="etapes"></ol>
+        </div>
+
+    </section>
+
+    <a href="recettes.html" class="bouton retour">
+        ← Toutes les recettes
+    </a>
+
+</main>
+
+<!-- Pied de page -->
+
+<footer>
+
+    <div class="container pied-page">
+
+        <div>
+            <h2>Atiya Cook</h2>
+            <p>Des saveurs d'ici et d'ailleurs,<br>
+                à découvrir et à partager.</p>
+        </div>
+
+        <div>
+            <h3>Navigation</h3>
+            <a href="index.html">Accueil</a>
+            <a href="recettes.html">Nos recettes</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h3>À découvrir</h3>
+            <a href="recettes.html">Entrées</a>
+            <a href="recettes.html">Plats principaux</a>
+            <a href="recettes.html">Desserts</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Atiya Cook — Fait avec passion ♡
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="assets/js/menu.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

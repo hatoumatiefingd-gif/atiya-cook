@@ -1,0 +1,442 @@
+
+:root {
+    --blanc: #ffffff;
+    --rose: #fff0f3;
+    --rose-poudre: #e9bcc8;
+    --vieux-rose: #926575;
+    --terracotta: #bc6344;
+    --brun: #38252c;
+}
+
+/* Général */
+
+body {
+    margin: 0;
+    background: var(--blanc);
+    color: var(--brun);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1, h2, h3, .logo, .signature {
+    font-family: Georgia, serif;
+}
+
+a { color: var(--brun); }
+
+a:hover {
+    color: var(--terracotta);
+    text-decoration: none;
+}
+
+/* Menu */
+
+.bandeau {
+    background: var(--vieux-rose);
+    color: white;
+    padding: 6px;
+    font-size: 12px;
+}
+
+.logo {
+    display: inline-block;
+    font-size: 36px;
+    font-style: italic;
+    padding: 10px 0;
+}
+
+.navbar {
+    margin-bottom: 0;
+    padding: 10px 0;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-nav a:hover {
+    background: transparent;
+    color: var(--vieux-rose);
+}
+
+.navbar-nav .actif {
+    color: var(--vieux-rose);
+    border-bottom: 2px solid var(--vieux-rose);
+}
+
+.navbar-nav .lien-contact {
+    background: var(--rose);
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+.navbar-nav .lien-contact:hover {
+    background: var(--vieux-rose);
+    color: white;
+}
+
+.navbar-toggle { font-size: 24px; }
+
+/* Présentation */
+
+.presentation {
+    background: var(--rose);
+    padding: 20px 15px 30px;
+}
+
+.presentation h2 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.sous-titre, .categorie {
+    color: var(--terracotta);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Grille des recettes */
+
+.recettes-accueil {
+    max-width: 900px;
+    padding: 5px 15px 25px;
+}
+
+.grille-recettes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 15px 0;
+}
+
+.grille-recettes img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.grille-recettes img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.categorie { margin-top: 10px; }
+
+.grille-recettes h3 {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+/* Boutons et partage */
+
+.bouton {
+    display: inline-block;
+    background: var(--terracotta);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.bouton:hover {
+    background: var(--brun);
+    color: white;
+}
+
+.partage {
+    background: var(--rose);
+    padding: 45px 20px;
+}
+
+.partage h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.partage .bouton {
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+/* Recherche et filtres */
+
+.liste-recettes, .detail-recette {
+    max-width: 1000px;
+    padding: 30px 15px;
+}
+
+.filtres {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.filtres input, .filtres select,
+.contact input, .contact textarea {
+    padding: 12px;
+    border: 1px solid var(--rose-poudre);
+    border-radius: 4px;
+    background: white;
+    outline-color: var(--terracotta);
+}
+
+.filtres input, .filtres select {
+    width: 250px;
+}
+
+#aucun-resultat {
+    padding: 20px;
+    color: var(--terracotta);
+}
+
+/* Détail recette */
+
+.detail-recette { text-align: left; }
+
+.fiche-recette {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.fiche-recette img {
+    width: 50%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.informations {
+    flex: 1;
+    background: var(--rose);
+    padding: 20px;
+}
+
+.informations h2, .preparation h2 {
+    font-size: 26px;
+}
+
+.detail-recette li {
+    padding: 6px 0;
+    line-height: 1.6;
+}
+
+.preparation {
+    margin-top: 30px;
+    border-top: 1px solid var(--rose-poudre);
+    padding-top: 15px;
+}
+
+.retour { margin-bottom: 30px; }
+
+/* Contact */
+
+.espace-contact {
+    display: flex;
+    gap: 40px;
+    max-width: 1050px;
+    padding: 40px 15px;
+}
+
+.contact-visuel, .contact {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-visuel {
+    background: var(--rose);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.contact-visuel img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.texte-contact { padding: 25px; }
+
+.texte-contact h2 { font-size: 28px; }
+
+.signature {
+    color: var(--vieux-rose);
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.contact { padding: 15px; }
+
+.contact h2 { margin-bottom: 25px; }
+
+.contact form { text-align: left; }
+
+.contact input, .contact textarea {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.contact label { font-weight: normal; }
+
+.ligne-contact {
+    display: flex;
+    gap: 15px;
+}
+
+.ligne-contact div {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact button { width: 100%; }
+
+#confirmation { margin-top: 15px; }
+
+/* Footer */
+
+footer {
+    background: var(--brun);
+    color: white;
+    padding: 40px 15px 15px;
+}
+
+.pied-page {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    gap: 30px;
+}
+
+footer h2 {
+    font-style: italic;
+    font-size: 32px;
+}
+
+footer h3 { font-size: 18px; }
+
+footer p, footer a {
+    color: var(--rose-poudre);
+    line-height: 1.8;
+}
+
+footer a {
+    display: block;
+    margin-bottom: 5px;
+}
+
+footer a:hover { color: white; }
+
+.copyright {
+    border-top: 1px solid var(--vieux-rose);
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 12px;
+    color: var(--rose-poudre);
+}
+
+/* Décorations et animation */
+
+.decoration {
+    position: absolute;
+    pointer-events: none;
+    animation: flottement 6s ease-in-out infinite;
+    filter: drop-shadow(0 4px 5px rgba(0,0,0,0.08));
+}
+
+.tomates {
+    width: 220px;
+    top: 130px;
+    left: 15px;
+}
+
+.poivrons {
+    width: 250px;
+    top: 195px;
+    right: 10px;
+    animation-delay: 1s;
+}
+
+.oignons {
+    width: 240px;
+    top: 440px;
+    left: 10px;
+    animation-delay: 2s;
+}
+
+.basilic {
+    width: 220px;
+    top: 450px;
+    right: 15px;
+    animation-delay: 3s;
+}
+
+@keyframes flottement {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-15px) rotate(3deg); }
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+    .decoration { display: none; }
+}
+
+@media (max-width: 767px) {
+
+    .logo { font-size: 28px; }
+
+    .navbar-header { text-align: left; }
+
+    .navbar-nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .presentation h2 { font-size: 28px; }
+
+    .grille-recettes {
+        grid-template-columns: 1fr;
+    }
+
+    .filtres, .fiche-recette, .ligne-contact,
+    .pied-page, .espace-contact {
+        flex-direction: column;
+    }
+
+    .filtres input, .filtres select,
+    .fiche-recette img, .informations {
+        width: 100%;
+    }
+
+    .grille-recettes img, .fiche-recette img {
+        height: 300px;
+    }
+
+    .ligne-contact { gap: 0; }
+
+    .pied-page {
+        text-align: center;
+        gap: 10px;
+    }
+
+    .partage h2 { font-size: 26px; }
+
+    .espace-contact { gap: 20px; }
+
+    .contact-visuel img { height: 250px; }
+}
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+    .decoration { animation: none; }
+
+    .grille-recettes img { transition: none; }
+
+    .grille-recettes img:hover { transform: none; }
+}
