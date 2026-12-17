@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Atiya Cook - Accueil</title>
-
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -13,21 +12,18 @@
 <body>
 
 <header>
-    <div class="bandeau">
-        Bienvenue dans notre univers gourmand ♡
-    </div>
+    <div class="bandeau">Bienvenue dans notre univers gourmand ♡</div>
 
+    <!-- Menu responsive avec Bootstrap -->
     <nav class="navbar">
         <div class="container">
-
             <div class="navbar-header">
-                <button class="navbar-toggle"
-                    data-toggle="collapse"
-                    data-target="#menu"
-                    aria-label="Ouvrir le menu">
+                <button type="button" class="navbar-toggle"
+                    data-toggle="collapse" data-target="#menu"
+                    aria-label="Menu de navigation"
+                    aria-controls="menu" aria-expanded="false">
                     ☰
                 </button>
-
                 <a class="logo" href="index.html">Atiya Cook</a>
             </div>
 
@@ -38,30 +34,20 @@
                     <li><a class="lien-contact" href="contact.html">Contact</a></li>
                 </ul>
             </div>
-
         </div>
     </nav>
 </header>
 
 <main>
-
-    <!-- Présentation -->
-
     <section class="presentation">
         <p class="sous-titre">LE PLAISIR DE CUISINER</p>
-
-        <h2>Des saveurs qui voyagent,<br>
-            des recettes qui rassemblent.</h2>
-
+        <h2>Des saveurs qui voyagent,<br>des recettes qui rassemblent.</h2>
         <p>Une invitation à découvrir, cuisiner et partager.</p>
     </section>
 
-    <!-- Recettes à la une -->
-
     <section class="recettes-accueil container">
-
+        <!-- Passage de l'identifiant de chaque recette dans l'URL -->
         <div class="grille-recettes">
-
             <article>
                 <a href="recette.html?id=attieke">
                     <img src="assets/images/attieke.jpg" alt="Attiéké poisson">
@@ -85,40 +71,24 @@
                     <h3>Chawarma au poulet</h3>
                 </a>
             </article>
-
         </div>
 
-        <a href="recettes.html" class="bouton">
-            Voir toutes les recettes →
-        </a>
-
+        <a href="recettes.html" class="bouton">Voir toutes les recettes →</a>
     </section>
-
-    <!-- Section partage -->
 
     <section class="partage">
         <p class="sous-titre">LA CUISINE ENSEMBLE</p>
-
         <h2>Et si vous partagiez vos saveurs ?</h2>
-
         <p>Chaque recette raconte une histoire. Partagez la vôtre avec nous.</p>
-
-        <a href="contact.html" class="bouton">
-            Partager une recette →
-        </a>
+        <a href="contact.html" class="bouton">Partager une recette →</a>
     </section>
-
 </main>
-
-<!-- Pied de page -->
 
 <footer>
     <div class="container pied-page">
-
         <div>
             <h2>Atiya Cook</h2>
-            <p>Des saveurs d'ici et d'ailleurs,<br>
-                à découvrir et à partager.</p>
+            <p>Des saveurs d'ici et d'ailleurs,<br>à découvrir et à partager.</p>
         </div>
 
         <div>
@@ -134,23 +104,18 @@
             <a href="recettes.html">Plats principaux</a>
             <a href="recettes.html">Desserts</a>
         </div>
-
     </div>
 
-    <div class="copyright">
-        © 2026 Atiya Cook — Fait avec passion ♡
-    </div>
+    <div class="copyright">© 2026 Atiya Cook — Fait avec passion ♡</div>
 </footer>
 
-<!-- Décorations culinaires -->
-
+<!-- Images décoratives animées avec CSS -->
 <img src="assets/images/tomates.png" class="decoration tomates" alt="">
 <img src="assets/images/poivrons.png" class="decoration poivrons" alt="">
 <img src="assets/images/oignons.png" class="decoration oignons" alt="">
 <img src="assets/images/basilic.png" class="decoration basilic" alt="">
 
-<!-- JavaScript -->
-
+<!-- Chargement de jQuery avant Bootstrap pour le fonctionnement du menu -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
 <script src="assets/js/menu.js"></script>

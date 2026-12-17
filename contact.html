@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Atiya Cook</title>
-
+    <title>Atiya Cook - Contact</title>
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -13,23 +12,25 @@
 <body>
 
 <header>
-    <div class="bandeau">
-        Bienvenue dans notre univers gourmand ♡
-    </div>
+    <div class="bandeau">Bienvenue dans notre univers gourmand ♡</div>
 
+    <!-- Menu responsive avec Bootstrap -->
     <nav class="navbar">
         <div class="container">
-
             <div class="navbar-header">
 
-                <button class="navbar-toggle" type="button"
+                <!-- Attributs ARIA pour l'accessibilité :
+                     aria-label : nom accessible du bouton
+                     aria-controls : identifiant du menu contrôlé
+                     aria-expanded : état initial du menu (fermé) -->
+                <button type="button" class="navbar-toggle"
                     data-toggle="collapse" data-target="#menu"
-                    aria-label="Ouvrir le menu">
+                    aria-label="Menu de navigation"
+                    aria-controls="menu" aria-expanded="false">
                     ☰
                 </button>
 
                 <a class="logo" href="index.html">Atiya Cook</a>
-
             </div>
 
             <div class="collapse navbar-collapse" id="menu">
@@ -39,15 +40,11 @@
                     <li><a class="lien-contact" href="contact.html">Contact</a></li>
                 </ul>
             </div>
-
         </div>
     </nav>
 </header>
 
 <main>
-
-    <!-- Présentation -->
-
     <section class="presentation">
         <p class="sous-titre">RESTONS EN CONTACT</p>
         <h2>Et si on échangeait ?</h2>
@@ -55,51 +52,34 @@
     </section>
 
     <section class="container espace-contact">
-
-        <!-- Partie gauche -->
-
         <article class="contact-visuel">
-
-            <img src="assets/images/contact.jpg"
-                alt="Ingrédients et ustensiles de cuisine">
+            <img src="assets/images/contact.jpg" alt="Ingrédients et ustensiles de cuisine">
 
             <div class="texte-contact">
                 <p class="sous-titre">PARTAGEONS NOS SAVEURS</p>
-
                 <h2>La cuisine, une passion à partager.</h2>
-
-                <p>
-                    Vos idées, vos recettes et vos suggestions
-                    sont toujours les bienvenues.
-                </p>
-
+                <p>Vos idées, vos recettes et vos suggestions sont toujours les bienvenues.</p>
                 <p class="signature">Avec passion, Atiya Cook ♡</p>
             </div>
-
         </article>
 
-        <!-- Partie droite : formulaire -->
-
         <div class="contact">
-
             <h2>Écrivez-nous</h2>
 
+            <!-- Validation HTML5 du formulaire :
+                 for associe le label à l'identifiant du champ
+                 required rend la saisie obligatoire -->
             <form id="form-contact">
-
                 <div class="ligne-contact">
-
                     <div>
                         <label for="nom">Nom</label>
-                        <input type="text" id="nom"
-                            placeholder="Votre nom" required>
+                        <input type="text" id="nom" placeholder="Votre nom" required>
                     </div>
 
                     <div>
                         <label for="prenom">Prénom</label>
-                        <input type="text" id="prenom"
-                            placeholder="Votre prénom" required>
+                        <input type="text" id="prenom" placeholder="Votre prénom" required>
                     </div>
-
                 </div>
 
                 <label for="email">Adresse e-mail</label>
@@ -114,30 +94,21 @@
                 <textarea id="message" rows="5"
                     placeholder="Écrivez votre message ici..." required></textarea>
 
-                <button type="submit" class="bouton">
-                    Envoyer mon message →
-                </button>
-
+                <button type="submit" class="bouton">Envoyer mon message →</button>
             </form>
 
+            <!-- role="status" permet aux lecteurs d'écran d'annoncer
+                 le message de confirmation ajouté par JavaScript -->
             <p id="confirmation" role="status"></p>
-
         </div>
-
     </section>
-
 </main>
 
-<!-- Pied de page -->
-
 <footer>
-
     <div class="container pied-page">
-
         <div>
             <h2>Atiya Cook</h2>
-            <p>Des saveurs d'ici et d'ailleurs,<br>
-                à découvrir et à partager.</p>
+            <p>Des saveurs d'ici et d'ailleurs,<br>à découvrir et à partager.</p>
         </div>
 
         <div>
@@ -153,17 +124,12 @@
             <a href="recettes.html">Plats principaux</a>
             <a href="recettes.html">Desserts</a>
         </div>
-
     </div>
 
-    <div class="copyright">
-        © 2026 Atiya Cook — Fait avec passion ♡
-    </div>
-
+    <div class="copyright">© 2026 Atiya Cook — Fait avec passion ♡</div>
 </footer>
 
-<!-- JavaScript -->
-
+<!-- jQuery doit être chargé avant Bootstrap 3 -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
 <script src="assets/js/menu.js"></script>

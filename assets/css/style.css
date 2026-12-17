@@ -1,4 +1,5 @@
 
+/* Variables CSS pour centraliser les couleurs du site */
 :root {
     --blanc: #ffffff;
     --rose: #fff0f3;
@@ -8,7 +9,7 @@
     --brun: #38252c;
 }
 
-/* Général */
+/* Styles généraux */
 
 body {
     margin: 0;
@@ -22,6 +23,10 @@ h1, h2, h3, .logo, .signature {
     font-family: Georgia, serif;
 }
 
+.logo, .signature, footer h2 {
+    font-style: italic;
+}
+
 a { color: var(--brun); }
 
 a:hover {
@@ -29,11 +34,22 @@ a:hover {
     text-decoration: none;
 }
 
+/* Utilisation de Flexbox pour aligner les éléments */
+.navbar-nav, .filtres, .fiche-recette,
+.espace-contact, .ligne-contact, .pied-page {
+    display: flex;
+}
+
+/* Couleur de fond commune aux différentes sections */
+.presentation, .partage, .informations, .contact-visuel {
+    background: var(--rose);
+}
+
 /* Menu */
 
 .bandeau {
     background: var(--vieux-rose);
-    color: white;
+    color: var(--blanc);
     padding: 6px;
     font-size: 12px;
 }
@@ -41,7 +57,6 @@ a:hover {
 .logo {
     display: inline-block;
     font-size: 36px;
-    font-style: italic;
     padding: 10px 0;
 }
 
@@ -51,7 +66,6 @@ a:hover {
 }
 
 .navbar-nav {
-    display: flex;
     align-items: center;
     gap: 20px;
 }
@@ -74,7 +88,7 @@ a:hover {
 
 .navbar-nav .lien-contact:hover {
     background: var(--vieux-rose);
-    color: white;
+    color: var(--blanc);
 }
 
 .navbar-toggle { font-size: 24px; }
@@ -82,7 +96,6 @@ a:hover {
 /* Présentation */
 
 .presentation {
-    background: var(--rose);
     padding: 20px 15px 30px;
 }
 
@@ -104,6 +117,7 @@ a:hover {
     padding: 5px 15px 25px;
 }
 
+/* CSS Grid : trois colonnes de même largeur */
 .grille-recettes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -111,14 +125,25 @@ a:hover {
     margin: 15px 0;
 }
 
-.grille-recettes img {
-    width: 100%;
-    height: 280px;
+/* object-fit permet de remplir le cadre sans déformer l'image */
+.grille-recettes img, .fiche-recette img, .contact-visuel img {
     object-fit: cover;
+}
+
+.grille-recettes img, .contact-visuel img {
+    width: 100%;
+}
+
+.grille-recettes img, .fiche-recette img {
     border-radius: 4px;
+}
+
+.grille-recettes img {
+    height: 280px;
     transition: 0.3s;
 }
 
+/* Déplacement de l'image vers le haut au survol de la souris */
 .grille-recettes img:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 15px rgba(0,0,0,0.1);
@@ -136,7 +161,7 @@ a:hover {
 .bouton {
     display: inline-block;
     background: var(--terracotta);
-    color: white;
+    color: var(--blanc);
     padding: 12px 25px;
     border: none;
     cursor: pointer;
@@ -144,11 +169,10 @@ a:hover {
 
 .bouton:hover {
     background: var(--brun);
-    color: white;
+    color: var(--blanc);
 }
 
 .partage {
-    background: var(--rose);
     padding: 45px 20px;
 }
 
@@ -170,18 +194,18 @@ a:hover {
 }
 
 .filtres {
-    display: flex;
     justify-content: center;
     gap: 15px;
     margin-bottom: 25px;
 }
 
+/* Styles communs aux champs de recherche et du formulaire */
 .filtres input, .filtres select,
 .contact input, .contact textarea {
     padding: 12px;
     border: 1px solid var(--rose-poudre);
     border-radius: 4px;
-    background: white;
+    background: var(--blanc);
     outline-color: var(--terracotta);
 }
 
@@ -199,7 +223,6 @@ a:hover {
 .detail-recette { text-align: left; }
 
 .fiche-recette {
-    display: flex;
     gap: 30px;
     align-items: flex-start;
 }
@@ -207,13 +230,10 @@ a:hover {
 .fiche-recette img {
     width: 50%;
     height: 400px;
-    object-fit: cover;
-    border-radius: 4px;
 }
 
 .informations {
     flex: 1;
-    background: var(--rose);
     padding: 20px;
 }
 
@@ -237,28 +257,24 @@ a:hover {
 /* Contact */
 
 .espace-contact {
-    display: flex;
     gap: 40px;
     max-width: 1050px;
     padding: 40px 15px;
 }
 
-.contact-visuel, .contact {
+/* Répartition de l'espace entre les éléments Flexbox.
+   min-width: 0 permet aux éléments de rétrécir si nécessaire. */
+.contact-visuel, .contact, .ligne-contact div {
     flex: 1;
     min-width: 0;
 }
 
 .contact-visuel {
-    background: var(--rose);
     border-radius: 6px;
     overflow: hidden;
 }
 
-.contact-visuel img {
-    width: 100%;
-    height: 330px;
-    object-fit: cover;
-}
+.contact-visuel img { height: 330px; }
 
 .texte-contact { padding: 25px; }
 
@@ -266,7 +282,6 @@ a:hover {
 
 .signature {
     color: var(--vieux-rose);
-    font-style: italic;
     margin-top: 20px;
 }
 
@@ -276,46 +291,35 @@ a:hover {
 
 .contact form { text-align: left; }
 
-.contact input, .contact textarea {
+.contact input, .contact textarea, .contact button {
     width: 100%;
+}
+
+.contact input, .contact textarea {
     margin-bottom: 15px;
 }
 
 .contact label { font-weight: normal; }
 
-.ligne-contact {
-    display: flex;
-    gap: 15px;
-}
-
-.ligne-contact div {
-    flex: 1;
-    min-width: 0;
-}
-
-.contact button { width: 100%; }
+.ligne-contact { gap: 15px; }
 
 #confirmation { margin-top: 15px; }
 
-/* Footer */
+/* Pied de page */
 
 footer {
     background: var(--brun);
-    color: white;
+    color: var(--blanc);
     padding: 40px 15px 15px;
 }
 
 .pied-page {
-    display: flex;
     justify-content: space-between;
     text-align: left;
     gap: 30px;
 }
 
-footer h2 {
-    font-style: italic;
-    font-size: 32px;
-}
+footer h2 { font-size: 32px; }
 
 footer h3 { font-size: 18px; }
 
@@ -329,7 +333,7 @@ footer a {
     margin-bottom: 5px;
 }
 
-footer a:hover { color: white; }
+footer a:hover { color: var(--blanc); }
 
 .copyright {
     border-top: 1px solid var(--vieux-rose);
@@ -339,8 +343,8 @@ footer a:hover { color: white; }
     color: var(--rose-poudre);
 }
 
-/* Décorations et animation */
-
+/* Positionnement et animation des images décoratives.
+   pointer-events: none empêche les images de bloquer les clics. */
 .decoration {
     position: absolute;
     pointer-events: none;
@@ -375,19 +379,19 @@ footer a:hover { color: white; }
     animation-delay: 3s;
 }
 
+/* Étapes de l'animation : déplacement vertical et rotation des images */
 @keyframes flottement {
     0%, 100% { transform: translateY(0) rotate(-3deg); }
     50% { transform: translateY(-15px) rotate(3deg); }
 }
 
-/* Responsive */
-
+/* Masquer les décorations sur les écrans de 1200px ou moins */
 @media (max-width: 1200px) {
     .decoration { display: none; }
 }
 
+/* Adaptation du site aux écrans de 767px ou moins */
 @media (max-width: 767px) {
-
     .logo { font-size: 28px; }
 
     .navbar-header { text-align: left; }
@@ -399,10 +403,12 @@ footer a:hover { color: white; }
 
     .presentation h2 { font-size: 28px; }
 
+    /* Passage de trois colonnes à une seule colonne */
     .grille-recettes {
         grid-template-columns: 1fr;
     }
 
+    /* Alignement vertical des éléments sur téléphone */
     .filtres, .fiche-recette, .ligne-contact,
     .pied-page, .espace-contact {
         flex-direction: column;
@@ -431,8 +437,8 @@ footer a:hover { color: white; }
     .contact-visuel img { height: 250px; }
 }
 
-/* Accessibilité */
-
+/* Désactivation des animations et des transitions concernées
+   si l'utilisateur préfère réduire les mouvements */
 @media (prefers-reduced-motion: reduce) {
     .decoration { animation: none; }
 

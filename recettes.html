@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Atiya Cook - Recettes</title>
-
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -13,22 +12,18 @@
 <body>
 
 <header>
-    <div class="bandeau">
-        Bienvenue dans notre univers gourmand ♡
-    </div>
+    <div class="bandeau">Bienvenue dans notre univers gourmand ♡</div>
 
+    <!-- Menu responsive avec Bootstrap -->
     <nav class="navbar">
         <div class="container">
-
             <div class="navbar-header">
-                <button class="navbar-toggle"
-                    type="button"
-                    data-toggle="collapse"
-                    data-target="#menu"
-                    aria-label="Ouvrir le menu">
+                <button type="button" class="navbar-toggle"
+                    data-toggle="collapse" data-target="#menu"
+                    aria-label="Menu de navigation"
+                    aria-controls="menu" aria-expanded="false">
                     ☰
                 </button>
-
                 <a class="logo" href="index.html">Atiya Cook</a>
             </div>
 
@@ -39,15 +34,11 @@
                     <li><a class="lien-contact" href="contact.html">Contact</a></li>
                 </ul>
             </div>
-
         </div>
     </nav>
 </header>
 
 <main>
-
-    <!-- Présentation -->
-
     <section class="presentation">
         <p class="sous-titre">À TABLE !</p>
         <h2>Découvrez nos recettes</h2>
@@ -55,11 +46,8 @@
     </section>
 
     <section class="container liste-recettes">
-
-        <!-- Recherche et filtre -->
-
+        <!-- Champs utilisés par JavaScript pour la recherche et le filtrage -->
         <div class="filtres">
-
             <input type="search" id="recherche"
                 placeholder="Rechercher une recette..."
                 aria-label="Rechercher une recette">
@@ -70,13 +58,10 @@
                 <option value="plat">Plats principaux</option>
                 <option value="dessert">Desserts</option>
             </select>
-
         </div>
 
-        <!-- Liste des recettes -->
-
+        <!-- L'attribut data-categorie permet de filtrer les recettes -->
         <div class="grille-recettes">
-
             <article data-categorie="entree">
                 <a href="recette.html?id=nems">
                     <img src="assets/images/nems.jpg" alt="Nems">
@@ -124,27 +109,18 @@
                     <h3>Chawarma au poulet</h3>
                 </a>
             </article>
-
         </div>
 
-        <p id="aucun-resultat" hidden>
-            Aucune recette trouvée.
-        </p>
-
+        <!-- Message affiché si aucune recette ne correspond à la recherche -->
+        <p id="aucun-resultat" hidden>Aucune recette trouvée.</p>
     </section>
-
 </main>
 
-<!-- Pied de page -->
-
 <footer>
-
     <div class="container pied-page">
-
         <div>
             <h2>Atiya Cook</h2>
-            <p>Des saveurs d'ici et d'ailleurs,<br>
-                à découvrir et à partager.</p>
+            <p>Des saveurs d'ici et d'ailleurs,<br>à découvrir et à partager.</p>
         </div>
 
         <div>
@@ -160,17 +136,12 @@
             <a href="recettes.html">Plats principaux</a>
             <a href="recettes.html">Desserts</a>
         </div>
-
     </div>
 
-    <div class="copyright">
-        © 2026 Atiya Cook — Fait avec passion ♡
-    </div>
-
+    <div class="copyright">© 2026 Atiya Cook — Fait avec passion ♡</div>
 </footer>
 
-<!-- JavaScript -->
-
+<!-- Chargement de jQuery avant Bootstrap -->
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="assets/js/bootstrap.min.js"></script>
 <script src="assets/js/menu.js"></script>

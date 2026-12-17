@@ -1,5 +1,7 @@
 
-/* Données des recettes */
+/* Objet contenant les données des recettes.
+   Chaque recette possède un identifiant unique et plusieurs propriétés.
+   Les ingrédients et les étapes sont stockés dans des tableaux. */
 
 const recettes = {
     nems: {
@@ -8,13 +10,8 @@ const recettes = {
         temps: "40 minutes",
         difficulte: "Moyenne",
         ingredients: [
-            "Feuilles de riz",
-            "Poulet haché",
-            "Carottes",
-            "Vermicelles de riz",
-            "Oignon",
-            "Sel et poivre",
-            "Huile"
+            "Feuilles de riz", "Poulet haché", "Carottes",
+            "Vermicelles de riz", "Oignon", "Sel et poivre", "Huile"
         ],
         etapes: [
             "Préparer les légumes et les vermicelles.",
@@ -31,13 +28,8 @@ const recettes = {
         temps: "45 minutes",
         difficulte: "Facile",
         ingredients: [
-            "Attiéké",
-            "Poisson",
-            "Tomates",
-            "Oignons",
-            "Concombre",
-            "Citron",
-            "Huile et épices"
+            "Attiéké", "Poisson", "Tomates", "Oignons",
+            "Concombre", "Citron", "Huile et épices"
         ],
         etapes: [
             "Nettoyer et assaisonner le poisson.",
@@ -54,14 +46,8 @@ const recettes = {
         temps: "1 h 30",
         difficulte: "Moyenne",
         ingredients: [
-            "Riz",
-            "Poisson",
-            "Concentré de tomates",
-            "Carottes",
-            "Chou",
-            "Manioc",
-            "Aubergines",
-            "Oignons et épices"
+            "Riz", "Poisson", "Concentré de tomates", "Carottes",
+            "Chou", "Manioc", "Aubergines", "Oignons et épices"
         ],
         etapes: [
             "Nettoyer et assaisonner le poisson.",
@@ -79,11 +65,8 @@ const recettes = {
         temps: "30 minutes",
         difficulte: "Facile",
         ingredients: [
-            "Semoule de mil",
-            "Yaourt nature",
-            "Lait",
-            "Sucre",
-            "Sucre vanillé"
+            "Semoule de mil", "Yaourt nature", "Lait",
+            "Sucre", "Sucre vanillé"
         ],
         etapes: [
             "Faire cuire la semoule de mil à la vapeur.",
@@ -100,14 +83,8 @@ const recettes = {
         temps: "1 heure",
         difficulte: "Facile",
         ingredients: [
-            "Poulet",
-            "Oignons",
-            "Citrons",
-            "Moutarde",
-            "Ail",
-            "Huile",
-            "Sel et poivre",
-            "Riz"
+            "Poulet", "Oignons", "Citrons", "Moutarde",
+            "Ail", "Huile", "Sel et poivre", "Riz"
         ],
         etapes: [
             "Faire mariner le poulet avec le citron, la moutarde et les épices.",
@@ -125,13 +102,8 @@ const recettes = {
         temps: "35 minutes",
         difficulte: "Facile",
         ingredients: [
-            "Pain tortilla",
-            "Poulet",
-            "Salade",
-            "Tomates",
-            "Oignons",
-            "Sauce blanche",
-            "Huile et épices"
+            "Pain tortilla", "Poulet", "Salade", "Tomates",
+            "Oignons", "Sauce blanche", "Huile et épices"
         ],
         etapes: [
             "Découper et assaisonner le poulet.",
@@ -144,46 +116,66 @@ const recettes = {
 };
 
 
-/* Affichage des recettes */
+/* Affichage dynamique de la recette */
 
-if (document.getElementById("detail")) {
+const detail = document.getElementById("detail");
 
+// Vérification de l'existence de la section détail dans la page
+if (detail) {
+
+    // Récupération de l'identifiant de la recette dans l'URL
     const id = new URLSearchParams(window.location.search).get("id");
     const recette = recettes[id];
 
     if (recette) {
+
+        // textContent permet de modifier le contenu textuel d'un élément HTML
         document.getElementById("nom").textContent = recette.nom;
-        document.getElementById("photo").src = "assets/images/" + recette.image;
-        document.getElementById("photo").alt = recette.nom;
         document.getElementById("temps").textContent = recette.temps;
         document.getElementById("difficulte").textContent = recette.difficulte;
 
+        // Modification du chemin et du texte alternatif de l'image
+        const photo = document.getElementById("photo");
+        photo.src = "assets/images/" + recette.image;
+        photo.alt = recette.nom;
+
+        const ingredients = document.getElementById("ingredients");
+        const etapes = document.getElementById("etapes");
+
+        // forEach parcourt chaque élément du tableau.
+        // innerHTML permet d'ajouter ici les balises li à la liste.
         recette.ingredients.forEach(ingredient => {
-            document.getElementById("ingredients").innerHTML += `<li>${ingredient}</li>`;
+            ingredients.innerHTML += `<li>${ingredient}</li>`;
         });
 
         recette.etapes.forEach(etape => {
-            document.getElementById("etapes").innerHTML += `<li>${etape}</li>`;
+            etapes.innerHTML += `<li>${etape}</li>`;
         });
 
     } else {
+        // Gestion du cas où la recette n'existe pas
         document.getElementById("nom").textContent = "Recette introuvable";
-        document.getElementById("detail").hidden = true;
+        detail.hidden = true;
     }
 }
 
 
-/* Formulaire de contact */
+/* Gestion du formulaire de contact */
 
 const formulaire = document.getElementById("form-contact");
 
 if (formulaire) {
+
+    // Écoute de l'événement de soumission du formulaire
     formulaire.addEventListener("submit", function(event) {
+
+        // Empêche la soumission classique et le rechargement de la page
         event.preventDefault();
 
         document.getElementById("confirmation").textContent =
             "Merci pour votre message ! Formulaire validé avec succès.";
 
+        // Réinitialisation des champs du formulaire
         formulaire.reset();
     });
 }
