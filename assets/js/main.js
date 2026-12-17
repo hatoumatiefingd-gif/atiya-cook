@@ -1,4 +1,3 @@
-
 /* Objet contenant les données des recettes.
    Chaque recette possède un identifiant unique et plusieurs propriétés.
    Les ingrédients et les étapes sont stockés dans des tableaux. */
@@ -8,7 +7,6 @@ const recettes = {
         nom: "Nems",
         image: "nems.jpg",
         temps: "40 minutes",
-        difficulte: "Moyenne",
         ingredients: [
             "Feuilles de riz", "Poulet haché", "Carottes",
             "Vermicelles de riz", "Oignon", "Sel et poivre", "Huile"
@@ -26,7 +24,6 @@ const recettes = {
         nom: "Attiéké poisson",
         image: "attieke.jpg",
         temps: "45 minutes",
-        difficulte: "Facile",
         ingredients: [
             "Attiéké", "Poisson", "Tomates", "Oignons",
             "Concombre", "Citron", "Huile et épices"
@@ -44,7 +41,6 @@ const recettes = {
         nom: "Thiéboudiène",
         image: "thieboudiene.jpg",
         temps: "1 h 30",
-        difficulte: "Moyenne",
         ingredients: [
             "Riz", "Poisson", "Concentré de tomates", "Carottes",
             "Chou", "Manioc", "Aubergines", "Oignons et épices"
@@ -63,7 +59,6 @@ const recettes = {
         nom: "Dèguè",
         image: "degue.jpg",
         temps: "30 minutes",
-        difficulte: "Facile",
         ingredients: [
             "Semoule de mil", "Yaourt nature", "Lait",
             "Sucre", "Sucre vanillé"
@@ -81,7 +76,6 @@ const recettes = {
         nom: "Poulet yassa",
         image: "yassa.jpg",
         temps: "1 heure",
-        difficulte: "Facile",
         ingredients: [
             "Poulet", "Oignons", "Citrons", "Moutarde",
             "Ail", "Huile", "Sel et poivre", "Riz"
@@ -100,7 +94,6 @@ const recettes = {
         nom: "Chawarma au poulet",
         image: "chawarma.jpg",
         temps: "35 minutes",
-        difficulte: "Facile",
         ingredients: [
             "Pain tortilla", "Poulet", "Salade", "Tomates",
             "Oignons", "Sauce blanche", "Huile et épices"
@@ -132,7 +125,6 @@ if (detail) {
         // textContent permet de modifier le contenu textuel d'un élément HTML
         document.getElementById("nom").textContent = recette.nom;
         document.getElementById("temps").textContent = recette.temps;
-        document.getElementById("difficulte").textContent = recette.difficulte;
 
         // Modification du chemin et du texte alternatif de l'image
         const photo = document.getElementById("photo");
